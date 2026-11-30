@@ -1,0 +1,62 @@
+quy trình của nav : 
+
+Ghép đề nghị thanh toán : PRS nó ghép với cái PI trong cái payment journals , ghép payment request nó ăn với PI trong phần payment journals 
+
+Check HCV nó phải khớp với lại vendor thanh toán không có chuyện 1 HCV.. nó đi với 2 vendor 
+Ngày posting date nó phải khớp với ngày ngân hàng cắt tiền 
+
+
+
+Phiếu chi : là phiếu chi tiền khác với phiếu đề nghị thanh toán ,
+\
+
+
+
+
+thời gian thanh toán công nợ từ t2-t4 , thì quy trình lọc ocong nợ nó sẽ là ngày đầu tháng cho tới ngày thanh toán , và ngày tiếp theo tới ngày cuối tháng 
+
+Quy trình mua : 1 cái giấy purchase request order , sau đó TBP duyệt  sau đó gửi qua thu mua, thu mua làm 1 cái purchasing order , sau đó a nghĩa duyệt sau đó làm 1 cái giấy dề nghị thanh toán Linh duyệt , sau đó làm phiếu chi chị nguyện chị xuân check sau đó a nghĩa kí rồi thì tiền mới đi 
+
+Thanh toán công nợ của HSBC : 
+Thánh toán techombank : công nợ nhanh 
+
+
+
+Giấy đề nghị thanh toán nó đi với PI và PI thường nó sẽ đi chung với hồ sơ gốc của thanh toán với DO , nó sẽ có thể nó có 2 ngày posting date , và ngày chi của hóa đơn còn ngày nhập lên của anh hiếu nó sẽ luôn là ngày 
+
+
+
+Có bank bán đô ra tiềng việt , và bán CAD ra tiềng việt nó ra , sau khi in phiếu chi nó sẽ ra lệnh ngân hàng 
+
+
+
+Lệnh ngân hàng thì nó sẽ bao gồm , sẽ check theo giấy hoặc thoe file nên gửi từng cái 1 lên ngân hàng để chi tiền 
+
+
+CHứng từ để tái cấp hạn mức : cho tất cả các bank MP3 sài chung vs DO , DO sẽ bên trình cấp chứng từ hạn mức với các ngân hàng liên quan tới chị xuân còn hồ sơ của A hiếu, Ngân hàng sẽ chuẩn bị toàn bộ hồ sơ, 
+
+Tùy cái nó có giao dịch nội bộ của DO vay hộ MP3 thì nó thuộc inter transfer mà minh sẽ loại AR mỗi tháng , 
+
+
+A HIếu sẽ dựa trên hóa đơn chứng từ của NCC 
+
+
+
+1 Bộ hóa đơn nó sẽ bao gồm : 1 PRS 2 phiếu nhập kho 2 cái hóa đơn giá trị gia tăng, 1 cái phiếu đè nghị thanh toán , 1 cái phếu chi 
+
+
+
+Của anh hiếu : giấy đề nghị thanh toán và hóa đơn phiếu chi , của chị linh PI nó sẽ chứa toàn bộ các giấy tờ liên quan để cấu thành cái PI
+
+
+Cái PI đóng cái vai trò là 1 cái document giấy từ từ việc mua hàng tới lúc nhập kho và toàn bộ các giấy tờ liên quan tới sản phẩm đóa 
+
+
+
+Lãi suất theo kì hạn update theo tuần 
+
+
+
+Thanh toán trên HSBC bao gồm  
+
+Thu tièn vay là khoảng mình deposit nhận từ ngân hàng ngân hàng ghi có mình ghi debit thôi 
