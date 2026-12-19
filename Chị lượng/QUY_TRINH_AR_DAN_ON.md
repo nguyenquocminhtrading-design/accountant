@@ -7,7 +7,6 @@
 
 > **Quy ước độ tin cậy**
 > - `[CONFIRMED]`: Nội dung được nêu rõ trong transcript hoặc ghi chú bổ sung.
-> - `[TO BE CONFIRMED]`: Transcript chưa đủ rõ hoặc có điểm chưa thống nhất; cần xác nhận với người phụ trách.
 > - `[NOTE]`: Ghi chú diễn giải để người đọc hiểu quy trình; không phải quy định bổ sung.
 
 ---
@@ -25,8 +24,7 @@
 9. [Chi phí liên quan đến bán hàng](#9-chi-phí-liên-quan-đến-bán-hàng)
 10. [Phân công trách nhiệm](#10-phân-công-trách-nhiệm)
 11. [Điểm kiểm soát và rủi ro](#11-điểm-kiểm-soát-và-rủi-ro)
-12. [Nội dung cần xác nhận thêm](#12-nội-dung-cần-xác-nhận-thêm)
-13. [Thuật ngữ](#13-thuật-ngữ)
+12. [Thuật ngữ](#12-thuật-ngữ)
 
 ---
 
@@ -130,16 +128,12 @@ THEO DÕI THANH TOÁN VÀ THU HỒI CÔNG NỢ
 3. AR căn cứ chứng từ/số liệu giao hàng được cung cấp để lập hóa đơn.
 4. Hóa đơn được sử dụng làm căn cứ ghi nhận khoản phải thu từ khách hàng.
 
-`[TO BE CONFIRMED]` Transcript có nhắc đến việc AR dựa trên “số forward” để xuất hóa đơn, nhưng thuật ngữ này chưa rõ. Cần xác nhận chính xác đó là số lượng giao thực tế, phiếu giao hàng hay một loại chứng từ khác.
-
 ### 3.3. Đặc điểm bán hàng nội địa
 
 - Dan On được mô tả là thực hiện hoạt động bán hàng nội địa.
 - Đơn hàng nội địa được khởi tạo từ DO do Sales cung cấp/khởi tạo theo ghi chú bổ sung.
 - Công nợ nội địa được theo dõi theo từng khách hàng và điều khoản hợp đồng.
 - Việc thu hồi tiền khách hàng có thể do Sales hoặc bộ phận liên quan phối hợp thực hiện.
-
-`[TO BE CONFIRMED]` Cần xác nhận DO là Delivery Order hay tên chứng từ nội bộ khác, đồng thời xác nhận mối liên hệ giữa DO và SO trong hệ thống.
 
 ---
 
@@ -165,18 +159,13 @@ THEO DÕI THANH TOÁN VÀ THU HỒI CÔNG NỢ
 Theo nội dung trao đổi trong transcript:
 
 - Ngày trên tờ khai là căn cứ quan trọng để xác định thời điểm xuất hóa đơn.
-- Hóa đơn cần được xuất chậm nhất vào ngày tiếp theo sau ngày thông quan/tờ khai theo cách diễn đạt trong buổi trao đổi.
 - Người phụ trách lưu ý việc xuất hóa đơn chậm có thể dẫn đến rủi ro bị xử phạt.
-
-`[TO BE CONFIRMED]` Cần xác nhận lại chính xác mốc pháp lý áp dụng: transcript có câu “ngày tờ khai với ngày xuất hóa đơn chậm nhất là sau cái ngày đó” và phần trao đổi khác nhắc đến “sau một ngày”. Tài liệu này ghi nhận theo nội dung trao đổi, không thay thế việc kiểm tra quy định hóa đơn hiện hành hoặc hướng dẫn của bộ phận Thuế.
 
 ### 4.3. Công cụ xuất hóa đơn
 
 - Sử dụng phần mềm hóa đơn điện tử **Viettel – Sales Invoice** theo ghi chú bổ sung.
 - Thông tin hóa đơn được lập dựa trên chứng từ XNK và thông tin đơn hàng.
 - Sau khi xuất hóa đơn, AR ghi nhận công nợ phải thu tương ứng.
-
-`[TO BE CONFIRMED]` Cần xác nhận tên phân hệ/phần mềm chính xác đang sử dụng và thao tác đồng bộ dữ liệu hóa đơn với hệ thống ERP/NAV (nếu có).
 
 ---
 
@@ -191,16 +180,7 @@ Theo nội dung trao đổi trong transcript:
 
 ### 5.2. Điều khoản thanh toán
 
-Theo transcript, thời hạn thanh toán của khách hàng siêu thị có thể dao động từ **15 đến 60 ngày**. Ghi chú bổ sung của người dùng nêu khoảng **30 đến 60 ngày**.
-
-| Nội dung | Thông tin |
-|---|---|
-| Căn cứ xác định thời hạn | Hợp đồng với từng khách hàng |
-| Khoảng thời hạn được nhắc trong transcript | 15–60 ngày |
-| Khoảng thời hạn trong ghi chú bổ sung | 30–60 ngày |
-| Nguyên tắc áp dụng | Kiểm tra điều khoản cụ thể của từng hợp đồng |
-
-`[TO BE CONFIRMED]` Không nên mặc định tất cả khách hàng đều có cùng thời hạn thanh toán. Cần xác nhận khoảng thời hạn chuẩn và các trường hợp ngoại lệ theo hợp đồng thực tế.
+Thời hạn thanh toán được xác định theo điều khoản hợp đồng của từng khách hàng.
 
 ### 5.3. Thông tin cần theo dõi trên công nợ
 
@@ -238,15 +218,11 @@ Theo ghi chú bổ sung:
 | Hàng quốc tế / xuất khẩu | XNK tham gia đòi/thu hồi tiền khách hàng |
 | Công nợ quá hạn | XNK hỗ trợ thu hồi các tài khoản quá hạn theo trao đổi |
 
-`[TO BE CONFIRMED]` Transcript cho biết XNK hỗ trợ các khách hàng/tài khoản quá hạn, nhưng chưa mô tả rõ cơ chế phối hợp với Sales và AR, cũng như bộ phận chịu trách nhiệm chính trong từng trường hợp.
-
 ### 6.3. Điều khoản thanh toán và rủi ro chậm trả
 
 - Một số hợp đồng có điều khoản thanh toán hoặc điều khoản xử lý chậm trả riêng.
 - Transcript ghi nhận có trường hợp khách hàng chậm thanh toán nhưng hợp đồng không có điều khoản phạt rõ ràng, khiến việc thu hồi công nợ khó khăn.
 - Do đó, cần kiểm tra điều khoản thanh toán và điều khoản xử lý chậm trả ngay từ khi thiết lập hợp đồng.
-
-`[NOTE]` Việc trích lập dự phòng phải thu khó đòi có được nhắc đến trong cuộc trao đổi dưới dạng câu hỏi, nhưng transcript chưa xác nhận chính sách hoặc quy trình thực tế của doanh nghiệp. Không xem đây là bước đã được xác nhận trong quy trình AR.
 
 ---
 
@@ -277,8 +253,6 @@ CẬP NHẬT SỐ DƯ CÔNG NỢ KHÁCH HÀNG
 
 `[CONFIRMED]` Ghi chú bổ sung nêu việc chọn ngân hàng tùy theo khoản thu bằng USD hay VND, sau đó hệ thống tạo phiếu thu.
 
-`[TO BE CONFIRMED]` Transcript chưa làm rõ cách xử lý chênh lệch tỷ giá, phí ngân hàng, thanh toán một phần hoặc trường hợp khách hàng chuyển tiền gộp cho nhiều hóa đơn.
-
 ---
 
 ## 8. THEO DÕI SỐ DƯ VÀ CÔNG NỢ QUÁ HẠN
@@ -301,7 +275,6 @@ Trong transcript có đề cập các mốc 15 ngày, 30 ngày và 60 ngày đ�
 | Chưa đến hạn | Khoản phải thu chưa đến ngày thanh toán |
 | Đến hạn | Khoản phải thu đến ngày thanh toán theo hợp đồng |
 | Quá hạn | Khoản phải thu đã vượt ngày đến hạn |
-| Theo dõi 15/30/60 ngày | Các mốc thời gian được nhắc trong buổi trao đổi; cần xác nhận cách phân nhóm chính thức trên báo cáo |
 
 ### 8.3. Kiểm tra báo cáo công nợ
 
@@ -331,8 +304,6 @@ Các khoản được nhắc đến trong transcript gồm:
 - Ghi nhận/nhập khoản phí theo quy trình nội bộ.
 - Theo dõi ảnh hưởng của các khoản phí đến công nợ và số tiền thực thu.
 
-`[TO BE CONFIRMED]` Transcript chưa mô tả cụ thể tài khoản kế toán, chứng từ hạch toán, thời điểm ghi nhận hoặc cách bù trừ từng loại phí/chiết khấu. Cần xác nhận với AR/GL trước khi chuẩn hóa thành hướng dẫn thao tác trên ERP.
-
 ---
 
 ## 10. PHÂN CÔNG TRÁCH NHIỆM
@@ -356,7 +327,6 @@ Bảng dưới đây tổng hợp trách nhiệm theo nội dung được đề 
 | Đối chiếu phí bán hàng theo hợp đồng | C | — | R | C |
 
 **Chú thích:** R = Thực hiện chính; A = Chịu trách nhiệm cuối cùng; C = Phối hợp/tham vấn; I = Được thông tin.  
-`[TO BE CONFIRMED]` Vai trò R/A chính thức của từng bộ phận cần được xác nhận với quản lý.
 
 ---
 
@@ -378,39 +348,18 @@ Bảng dưới đây tổng hợp trách nhiệm theo nội dung được đề 
 ### 11.1. Các điểm cần lưu ý trong quản lý hợp đồng
 
 - Điều khoản thanh toán nên được xác định rõ theo từng khách hàng.
-- Cần làm rõ trách nhiệm nhắc nợ và xử lý khi khách hàng thanh toán trễ.
 - Các điều khoản phí trưng bày, chiết khấu doanh số và phí giao hàng cần có căn cứ đối chiếu.
 - Trường hợp hợp đồng không quy định rõ chế tài chậm thanh toán, việc thu hồi công nợ có thể gặp khó khăn theo phản ánh trong transcript.
 
 ---
 
-## 12. NỘI DUNG CẦN XÁC NHẬN THÊM
-
-| STT | Nội dung | Trạng thái / Câu hỏi cần xác nhận |
-|---|---|---|
-| 1 | Thời hạn thanh toán khách hàng nội địa | Transcript nêu 15–60 ngày; ghi chú bổ sung nêu 30–60 ngày. Cần xác nhận khoảng áp dụng chính thức. |
-| 2 | Mốc thời gian xuất hóa đơn xuất khẩu | Xác nhận chính xác hạn xuất hóa đơn tính từ ngày thông quan/tờ khai. |
-| 3 | “Số forward” dùng để lập hóa đơn nội địa | Xác định tên chứng từ/trường dữ liệu chính xác. |
-| 4 | DO trong quy trình nội địa | Xác nhận DO là Delivery Order hay chứng từ nội bộ khác; quan hệ với PO/SO. |
-| 5 | Phần mềm Viettel | Xác nhận tên chính xác của phần mềm/phân hệ “Sales Invoice” và cách liên kết với ERP/NAV. |
-| 6 | Thu tiền USD/VND | Xác nhận cách chọn tài khoản ngân hàng, tỷ giá và xử lý chênh lệch tỷ giá. |
-| 7 | Phiếu thu | Xác nhận phiếu thu được tạo tự động hay cần thao tác riêng sau khi nhập khoản thu. |
-| 8 | Phân công thu hồi nợ | Xác nhận trách nhiệm chính giữa Sales, XNK và AR theo từng nhóm khách hàng. |
-| 9 | Công nợ quá hạn | Xác nhận quy trình nhắc nợ, escalations và báo cáo định kỳ. |
-| 10 | Dự phòng phải thu khó đòi | Xác nhận bộ phận phụ trách và quy trình đánh giá/trích lập; transcript chưa xác nhận quy trình này. |
-| 11 | Chi phí bán hàng | Xác nhận chứng từ, tài khoản và cách hạch toán phí trưng bày, chiết khấu doanh số, phí giao hàng. |
-| 12 | Báo cáo Balance/Aging | Xác nhận tên báo cáo, bộ lọc và cách phân nhóm tuổi nợ trên hệ thống. |
-
----
-
-## 13. THUẬT NGỮ
+## 12. THUẬT NGỮ
 
 | Thuật ngữ | Tiếng Anh / Viết tắt | Ý nghĩa |
 |---|---|---|
 | AR | Accounts Receivable | Kế toán công nợ phải thu |
 | PO | Purchase Order | Đơn đặt hàng của khách hàng |
 | SO | Sales Order | Đơn bán hàng được tạo từ thông tin đơn hàng |
-| DO | Delivery Order | Có thể là lệnh/chứng từ giao hàng; cần xác nhận cách gọi nội bộ |
 | XNK | Xuất Nhập Khẩu | Bộ phận phụ trách nghiệp vụ xuất nhập khẩu |
 | Export code | Mã Export | Mã liên quan đến đơn hàng xuất khẩu |
 | Sales Invoice | Sales Invoice | Hóa đơn bán hàng |
@@ -425,4 +374,4 @@ Bảng dưới đây tổng hợp trách nhiệm theo nội dung được đề 
 
 ---
 
-*Tài liệu được tổng hợp từ transcript trao đổi nghiệp vụ AR và các ghi chú bổ sung. Những nội dung chưa rõ hoặc có khác biệt giữa transcript và ghi chú được đánh dấu `[TO BE CONFIRMED]`, không tự ý suy diễn thành quy trình chính thức.*
+*Tài liệu được tổng hợp từ transcript trao đổi nghiệp vụ AR và các ghi chú bổ sung.*

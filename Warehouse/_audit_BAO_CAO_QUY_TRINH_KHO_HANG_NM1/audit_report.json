@@ -1,0 +1,52 @@
+[
+  {
+    "page": 1,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 18.52,
+    "redPixels": 29575,
+    "navyPixels": 10379,
+    "hasFooter": true,
+    "png": "C:\\Users\\minhnq\\Documents\\Accountant team\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_KHO_HANG_NM1\\page_1.png"
+  },
+  {
+    "page": 2,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 32.24,
+    "redPixels": 13133,
+    "navyPixels": 20154,
+    "hasFooter": true,
+    "png": "C:\\Users\\minhnq\\Documents\\Accountant team\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_KHO_HANG_NM1\\page_2.png"
+  },
+  {
+    "page": 3,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 10.87,
+    "redPixels": 25163,
+    "navyPixels": 2675,
+    "hasFooter": true,
+    "png": "C:\\Users\\minhnq\\Documents\\Accountant team\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_KHO_HANG_NM1\\page_3.png"
+  },
+  {
+    "page": 4,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 13.27,
+    "redPixels": 25136,
+    "navyPixels": 11114,
+    "hasFooter": true,
+    "png": "C:\\Users\\minhnq\\Documents\\Accountant team\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_KHO_HANG_NM1\\page_4.png"
+  },
+  {
+    "page": 5,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 21.44,
+    "redPixels": 39436,
+    "navyPixels": 33159,
+    "hasFooter": true,
+    "png": "C:\\Users\\minhnq\\Documents\\Accountant team\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_KHO_HANG_NM1\\page_5.png"
+  }
+]
