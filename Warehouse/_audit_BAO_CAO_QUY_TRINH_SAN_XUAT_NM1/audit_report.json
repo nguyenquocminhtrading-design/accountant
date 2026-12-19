@@ -1,0 +1,62 @@
+[
+  {
+    "page": 1,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 17.94,
+    "redPixels": 28635,
+    "navyPixels": 10486,
+    "hasFooter": true,
+    "png": "C:\\Users\\Acer\\Desktop\\Dan on food\\accountant\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_SAN_XUAT_NM1\\page_1.png"
+  },
+  {
+    "page": 2,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 34.04,
+    "redPixels": 13481,
+    "navyPixels": 11900,
+    "hasFooter": true,
+    "png": "C:\\Users\\Acer\\Desktop\\Dan on food\\accountant\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_SAN_XUAT_NM1\\page_2.png"
+  },
+  {
+    "page": 3,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 14.82,
+    "redPixels": 13284,
+    "navyPixels": 19682,
+    "hasFooter": true,
+    "png": "C:\\Users\\Acer\\Desktop\\Dan on food\\accountant\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_SAN_XUAT_NM1\\page_3.png"
+  },
+  {
+    "page": 4,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 13.89,
+    "redPixels": 25194,
+    "navyPixels": 11137,
+    "hasFooter": true,
+    "png": "C:\\Users\\Acer\\Desktop\\Dan on food\\accountant\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_SAN_XUAT_NM1\\page_4.png"
+  },
+  {
+    "page": 5,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 18.63,
+    "redPixels": 38425,
+    "navyPixels": 18603,
+    "hasFooter": true,
+    "png": "C:\\Users\\Acer\\Desktop\\Dan on food\\accountant\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_SAN_XUAT_NM1\\page_5.png"
+  },
+  {
+    "page": 6,
+    "status": "PASS",
+    "issues": [],
+    "inkRatioPct": 4.77,
+    "redPixels": 1192,
+    "navyPixels": 10024,
+    "hasFooter": true,
+    "png": "C:\\Users\\Acer\\Desktop\\Dan on food\\accountant\\Warehouse\\_audit_BAO_CAO_QUY_TRINH_SAN_XUAT_NM1\\page_6.png"
+  }
+]
