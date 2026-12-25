@@ -5,10 +5,9 @@
 > **Năm:** 2026  
 > **Nguồn dữ liệu:** Transcript buổi tham quan/thực tế nhà máy và ghi nhận quá trình sản xuất NM1 (~41 phút).  
 > **Phạm vi:** Quy trình sơ chế đầu nguồn, sấy hạt, phối – chiết rót, đậy nắp/hàn màng bạc, in tem – dán tem – xoay tem, xếp tray và pallet tại NM1.  
-> **Mục tiêu:** Hệ thống hóa quy trình sản xuất và các điểm kiểm soát được ghi nhận tại NM1; phân biệt rõ nội dung đã nêu trong nguồn với mục cần xác nhận.
+> **Mục tiêu:** Hệ thống hóa quy trình sản xuất và các điểm kiểm soát được ghi nhận tại NM1.
 
 > **Quy ước**
-> - Các nội dung chưa chắc, có thể do lỗi phiên âm transcript hoặc chưa đối chiếu tài liệu chính thức được gắn nhãn `[CẦN XÁC NHẬN]`.
 > - Báo cáo không thay thế quy trình/SOP, thông số kỹ thuật, quy định an toàn hoặc ma trận phân quyền chính thức của công ty.
 
 ---
@@ -96,11 +95,10 @@ Mỗi loại hũ/màu có thể dùng khuôn riêng theo ghi nhận nguồn. N�
 
 - Bên sơ chế nhận nguyên liệu đầu vào, lựa, phân loại, kiểm màu và Xray nguyên liệu.
 - Công đoạn sấy nhận hàng đã sơ chế để chuyên sấy; khâu Xray thành phẩm được ghi nhận do bên sấy thực hiện để kiểm tra lại.
-- Trình tự lựa → Xray nguyên liệu → Xray thành phẩm → chiết hũ đã được nguồn transcript nhắc một phần và `[CẦN XÁC NHẬN]` để đối chiếu tài liệu quy trình chính thức.
 
 ### 3.2. Sấy hạt
 
-Có 7 máy sấy được nhắc đến trong nguồn. Các loại hạt công suất lớn gồm điều, hạnh nhân, mắc ca, hồ đào; hạt dẻ được nhắc là nằm ở quy trình/khu vực khác nhưng cần xác nhận.
+Có 7 máy sấy được nhắc đến trong nguồn. Các loại hạt công suất lớn gồm điều, hạnh nhân, mắc ca, hồ đào.
 
 #### Nhánh không muối
 
@@ -116,15 +114,7 @@ Có 7 máy sấy được nhắc đến trong nguồn. Các loại hạt công s
 
 ### 3.3. Thông số và hiện tượng ghi nhận
 
-| Nội dung | Giá trị/ghi nhận trong nguồn | Tình trạng |
-|---|---|---|
-| Độ ẩm đầu vào | Chuẩn khống chế ~5,5%; có lô ~6% | Một số lô thấp/hơn chuẩn `[CẦN XÁC NHẬN]` |
-| Độ ẩm thành phẩm | Ghi nhận dao động 1,8–2,5%; tối đa nhắc đến 2,5%; thực tế thường chỉnh 1,8/1,9/2,0 | `[CẦN XÁC NHẬN]` tiêu chuẩn chính thức |
-| Hao hụt sấy bình thường | Ghi nhận ~3%; hàng đẹp/đầu vào khô có thể ~2,5% | `[CẦN XÁC NHẬN]` định mức chính thức |
-| Công suất 1 ca 12 giờ | Hạnh nhân ~8–9 tấn; điều ~8 tấn, có biến động | `[CẦN XÁC NHẬN]` số báo cáo chính thức |
-| Số công suất báo cáo | Cần lấy số bình quân từ anh Trí theo quý/năm | `[CẦN XÁC NHẬN]` |
-
-Đầu vào độ ẩm cao có thể làm hao hụt ẩm tăng. Hàng sấy quá khô hoặc không đạt độ giòn cần điều chỉnh/sấy lại. Với hạt dẻ sấy xanh, nguồn ghi nhận việc tăng lượng muối làm hao hụt giảm do trọng lượng muối bám tăng, không phải do độ ẩm; điểm này `[CẦN XÁC NHẬN]`.
+Đầu vào độ ẩm cao có thể làm hao hụt ẩm tăng. Hàng sấy quá khô hoặc không đạt độ giòn cần điều chỉnh/sấy lại.
 
 ### 3.4. Xử lý sản phẩm không đạt
 
@@ -132,10 +122,10 @@ Có 7 máy sấy được nhắc đến trong nguồn. Các loại hạt công s
 |---|---|
 | Không đạt độ giòn | Sấy lại |
 | Không đồng màu/hạt xấu | Chuyển mục đích sử dụng cho khách hàng khác |
-| Hàng chuẩn cao lẫn nhiều hạt xấu | Hạ chuẩn sang code khác/mix; ví dụ “mít đít” cần xác nhận nghĩa |
+| Hàng chuẩn cao lẫn nhiều hạt xấu | Hạ chuẩn sang code khác/mix |
 | Cục/vón cục nhiều | Chuyển làm bột nếu không được kho lấy hết |
 
-Nguồn nhấn mạnh “linh hoạt trong sản xuất” và việc chuyển mục đích sử dụng là thường xuyên. Khi hao hụt lô vượt định mức, kế toán yêu cầu điều tra, giải trình với bằng chứng; mức định mức chính thức `[CẦN XÁC NHẬN]`.
+Nguồn nhấn mạnh “linh hoạt trong sản xuất” và việc chuyển mục đích sử dụng là thường xuyên.
 
 ---
 
@@ -148,7 +138,7 @@ Nguồn nhấn mạnh “linh hoạt trong sản xuất” và việc chuyển m
 
 ### 4.2. Xả nitơ
 
-Hũ ra khỏi máy chiết được vệ sinh lại, xả nitơ và đậy nắp. Nitơ được dùng để đẩy oxy trong hũ, thay cho gói hút ẩm theo cách ghi nhận. Không dùng gói hút ẩm do concern ô nhiễm môi trường; sau mở nắp, hướng dẫn người dùng cần bảo quản nơi mát theo ghi nhận, `[CẦN XÁC NHẬN]` hướng dẫn chính thức.
+Hũ ra khỏi máy chiết được vệ sinh lại, xả nitơ và đậy nắp. Nitơ được dùng để đẩy oxy trong hũ, thay cho gói hút ẩm theo cách ghi nhận.
 
 ### 4.3. Nắp
 
@@ -250,7 +240,6 @@ Bảng vai trò chỉ tổng hợp nội dung ghi nhận trong buổi tham quan;
 ### 9.2. Bảo trì
 
 - Bảo trì theo kế hoạch, chu kỳ 3 tháng/6 tháng tùy vị trí máy được nhắc đến.
-- Cục nhựa hút có dấu hiệu giãn/hư nên cần thay; kế hoạch thay chính thức cần xác nhận.
 - Khi robot/máy lỗi, bảo trì chuyền hỗ trợ thay phụ tùng ngay theo ghi nhận.
 - Kế hoạch bảo trì tổng thể 1 năm cho tất cả máy cần hỏi anh Hên/anh Danh.
 
@@ -263,5 +252,4 @@ Bảng vai trò chỉ tổng hợp nội dung ghi nhận trong buổi tham quan;
 | Màng bạc/siêu bạc | Màng bạc hoặc màng nhôm hàn miệng hũ được đề cập trong transcript |
 | Tem chính/tem phụ | Tem chính và tem phụ; nội dung/yêu cầu chính xác cần đối chiếu |
 | Tray | Khay chứa hũ trong quy trình xếp |
-| Code B/Code C | Mã chuẩn chất lượng được nhắc trong ví dụ; tiêu chuẩn chính thức cần xác nhận |
-| [CẦN XÁC NHẬN] | Nội dung chưa chắc, chưa đủ căn cứ hoặc cần đối chiếu tài liệu chính thức |
+| Code B/Code C | Mã chuẩn chất lượng được nhắc trong ví dụ |
